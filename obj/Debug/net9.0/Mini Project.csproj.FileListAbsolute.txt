@@ -1,0 +1,196 @@
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\appsettings.Development.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\appsettings.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.staticwebassets.runtime.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.staticwebassets.endpoints.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.exe
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.deps.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.runtimeconfig.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.dll
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\bin\Debug\net9.0\Mini Project.pdb
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.AssemblyInfoInputs.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.AssemblyInfo.cs
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.csproj.CoreCompileInputs.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.MvcApplicationPartsAssemblyInfo.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.RazorAssemblyInfo.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.RazorAssemblyInfo.cs
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.sourcelink.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\scopedcss\bundle\Mini Project.styles.css
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\scopedcss\projectbundle\Mini Project.bundle.scp.css
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\zaq70lcbeb-b9sayid5wm.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\b5k4yxliem-61n19gt1b8.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\86yooiv2r0-xtxxf3hu2r.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\11x3s36hfb-bqjiyaj88i.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\h0a8xlw1xb-c2jlpeoesf.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\9tdma8vvte-erw9l3u2r3.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\accc7fs32k-aexeepp0ev.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\euswi2rjfv-d7shbmvgxk.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\0yik3kowwz-ausgxo2sd3.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\y6mhknt1ab-k8d9w2qqmf.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\7o0ps3wyel-cosvhxvwiu.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\io9708nauf-ub07r2b239.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\kcd6cbv0yz-fvhpjtyr6v.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\0sem2kzt8i-b7pk76d08c.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\x2fh1ol12y-fsbi9cje9m.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\9un0ffi6wp-rzd6atqjts.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\ivo2q8vwrw-ee0r1s7dh0.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\spi0wl6bup-dxx9fxp4il.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\qcqzyt9lq1-jd9uben2k1.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\my4tqbxpkh-khv3u5hwcm.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\53bbyrw5bk-r4e9w2rdcm.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\y0utmw7ny6-lcd1t2u6c8.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\jc5p0z603z-c2oey78nd0.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\icc07yl8lo-tdbxkamptv.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\daljl2s9i1-j5mq2jizvt.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\lzkja54vhb-06098lyss8.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\bvto2dll9r-nvvlpmu67g.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\u39idlsg8n-s35ty4nyc5.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\h2s20k0ltv-pj5nd1wqec.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\z7gn8mne04-46ein0sx1k.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\61cfmprlmv-v0zj4ognzu.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\89lhiuu0r0-37tfw0ft22.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\gfwr3pilep-hrwsygsryq.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\gf8crag9zi-pk9g2wxc8p.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\t2bj6pvul4-ft3s53vfgj.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\3y9675i7jj-6cfz1n2cew.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\f5uftve3d0-6pdc2jztkx.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\unqh0gvimx-493y06b0oq.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\vn7g233usk-iovd86k7lj.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\98kjghci5b-vr1egmr9el.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\vslaug2e6h-kbrnm935zg.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\0jssq01ck4-jj8uyg4cgr.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\afiw08q5ka-y7v9cxd14o.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\0bmmiyj86z-notf2xhcfb.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\hhfc6hhw4u-h1s4sie4z3.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\ge3ym1bi9s-63fj8s7r0e.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\lakdh8igv4-0j3bgjxly4.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\eoxm86al70-47otxtyo56.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\aaaezwhiz2-4v8eqarkd7.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\52h6t2rugo-356vix0kms.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\t9xbxuy849-83jwlth58m.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\yx5juszbgg-mrlpezrjn3.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\1twz8p72mj-lzl9nlhx6b.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\otvuodymac-ag7o75518u.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\ezsn1gt8mx-x0q3zqp4vz.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\ozbdw8ohnm-0i3buxo5is.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\sgl4mfr9xv-o1o13a6vjx.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\q86p4x8343-ttgo8qnofa.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\n99j703o0z-2z0ns9nrw6.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\jjminyu1xz-muycvpuwrr.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\yrwi4l7bs9-87fc7y1x7t.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\p3vwm83tqx-mlv21k5csn.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\8hrxkeg1gz-npp2ddevmt.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\compressed\mpexruj2ls-npp2ddevmt.gz
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\staticwebassets.build.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\staticwebassets.development.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.dll
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\refint\Mini Project.dll
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.pdb
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\Mini Project.genruntimeconfig.cache
+D:\CMC\cơ sở dữ liệu\Xem tác vụ RAM_files\Mini Project\obj\Debug\net9.0\ref\Mini Project.dll
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.GeneratedMSBuildEditorConfig.editorconfig
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.AssemblyInfoInputs.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.AssemblyInfo.cs
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.csproj.CoreCompileInputs.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.MvcApplicationPartsAssemblyInfo.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.RazorAssemblyInfo.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.RazorAssemblyInfo.cs
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.sourcelink.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\appsettings.Development.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\appsettings.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.staticwebassets.endpoints.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.staticwebassets.runtime.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.exe
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.deps.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.runtimeconfig.json
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.dll
+D:\CMC\Công nghệ lập trình web\Mini Project\bin\Debug\net9.0\Mini Project.pdb
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\scopedcss\bundle\Mini Project.styles.css
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\scopedcss\projectbundle\Mini Project.bundle.scp.css
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\zaq70lcbeb-b9sayid5wm.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\b5k4yxliem-61n19gt1b8.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\86yooiv2r0-xtxxf3hu2r.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\11x3s36hfb-bqjiyaj88i.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\h0a8xlw1xb-c2jlpeoesf.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\9tdma8vvte-erw9l3u2r3.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\accc7fs32k-aexeepp0ev.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\euswi2rjfv-d7shbmvgxk.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\0yik3kowwz-ausgxo2sd3.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\y6mhknt1ab-k8d9w2qqmf.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\7o0ps3wyel-cosvhxvwiu.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\io9708nauf-ub07r2b239.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\kcd6cbv0yz-fvhpjtyr6v.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\0sem2kzt8i-b7pk76d08c.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\x2fh1ol12y-fsbi9cje9m.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\9un0ffi6wp-rzd6atqjts.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\ivo2q8vwrw-ee0r1s7dh0.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\spi0wl6bup-dxx9fxp4il.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\qcqzyt9lq1-jd9uben2k1.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\my4tqbxpkh-khv3u5hwcm.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\53bbyrw5bk-r4e9w2rdcm.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\y0utmw7ny6-lcd1t2u6c8.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\jc5p0z603z-c2oey78nd0.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\icc07yl8lo-tdbxkamptv.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\daljl2s9i1-j5mq2jizvt.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\lzkja54vhb-06098lyss8.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\bvto2dll9r-nvvlpmu67g.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\u39idlsg8n-s35ty4nyc5.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\h2s20k0ltv-pj5nd1wqec.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\z7gn8mne04-46ein0sx1k.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\61cfmprlmv-v0zj4ognzu.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\89lhiuu0r0-37tfw0ft22.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\gfwr3pilep-hrwsygsryq.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\gf8crag9zi-pk9g2wxc8p.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\t2bj6pvul4-ft3s53vfgj.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\3y9675i7jj-6cfz1n2cew.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\f5uftve3d0-6pdc2jztkx.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\unqh0gvimx-493y06b0oq.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\vn7g233usk-iovd86k7lj.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\98kjghci5b-vr1egmr9el.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\vslaug2e6h-kbrnm935zg.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\0jssq01ck4-jj8uyg4cgr.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\afiw08q5ka-y7v9cxd14o.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\0bmmiyj86z-notf2xhcfb.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\hhfc6hhw4u-h1s4sie4z3.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\ge3ym1bi9s-63fj8s7r0e.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\lakdh8igv4-0j3bgjxly4.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\eoxm86al70-47otxtyo56.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\aaaezwhiz2-4v8eqarkd7.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\52h6t2rugo-356vix0kms.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\t9xbxuy849-83jwlth58m.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\yx5juszbgg-mrlpezrjn3.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\1twz8p72mj-lzl9nlhx6b.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\otvuodymac-ag7o75518u.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\ezsn1gt8mx-x0q3zqp4vz.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\ozbdw8ohnm-0i3buxo5is.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\sgl4mfr9xv-o1o13a6vjx.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\q86p4x8343-ttgo8qnofa.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\n99j703o0z-2z0ns9nrw6.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\jjminyu1xz-muycvpuwrr.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\yrwi4l7bs9-87fc7y1x7t.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\p3vwm83tqx-mlv21k5csn.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\8hrxkeg1gz-npp2ddevmt.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\compressed\mpexruj2ls-npp2ddevmt.gz
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\staticwebassets.build.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\staticwebassets.development.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.dll
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\refint\Mini Project.dll
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.pdb
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\Mini Project.genruntimeconfig.cache
+D:\CMC\Công nghệ lập trình web\Mini Project\obj\Debug\net9.0\ref\Mini Project.dll

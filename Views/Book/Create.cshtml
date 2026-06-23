@@ -1,0 +1,41 @@
+﻿@model Mini_Project.Models.Book
+
+<h2>Create Book</h2>
+
+<form method="post">
+
+    <div>
+        <label>Book Name</label>
+
+        <input type="text" name="Name" value="@Model?.Name" />
+
+        <span style="color:red">
+            @Html.ValidationMessageFor(x => x.Name)
+        </span>
+    </div>
+
+    <br />
+
+    <div>
+        <label>Price</label>
+
+        <input type="number" name="Price" value="@Model?.Price" />
+
+        <span style="color:red">
+            @Html.ValidationMessageFor(x => x.Price)
+        </span>
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Save
+    </button>
+
+</form>
+
+<br />
+
+<h3 style="color:green">
+    @ViewBag.Message
+</h3>
